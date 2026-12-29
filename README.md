@@ -6,9 +6,8 @@ cara cek koneksi database
 
 ```
 cd /d/pos-baker-5024
-rm -rf out
-javac -cp "lib/*" -d out src/com/oleholehpos/config/DatabaseConnection.java src/com/oleholehpos/Main.java
-java -cp "out;lib/*" com.oleholehpos.Main
+javac -cp "lib/*" -d out src/com/oleholehpos/config/EnvConfig.java src/com/oleholehpos/config/DatabaseConnection.java src/com/oleholehpos/config/TestKoneksi.java
+java -cp "out;lib/*" com.oleholehpos.config.TestKoneksi
 ```
 
 cara run app
