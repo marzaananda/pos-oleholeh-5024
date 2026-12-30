@@ -18,7 +18,7 @@ replay_pid*
 
 # IDE - VS Code (opsional: hapus baris .vscode/ jika ingin settings.json ikut ter-push)
 .vscode/
-
+.env
 # IDE - IntelliJ IDEA & Eclipse & NetBeans
 .idea/
 *.iml
